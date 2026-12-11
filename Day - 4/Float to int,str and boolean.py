@@ -1,0 +1,15 @@
+print("Float to Integer, String, Boolean TypeConversions")
+val = 12345678.90
+print(val, type(val))
+int_val = int(val)
+print(int_val, type(int(val)))
+str_val = str(val)
+print(str_val, type(str(val)))
+bool_val = bool(val)
+print(bool_val, type(bool(val)))
+#        0r
+print()
+print(val, type(val))
+print(int_val, type(int_val))
+print(str_val, type(str_val))
+print(bool_val, type(bool_val))
